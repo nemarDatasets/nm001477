@@ -1,0 +1,17 @@
+{
+  "name": {
+    "Description": "Channel-number placeholder identifier (S1..S204 / D1..D204) inherited from the 204-channel source table export. These are NOT physical optode identities: per Shin et al. (2017, doi:10.1038/s41598-017-16639-0), the OBELAB NIRSIT hardware uses 24 physical sources and 32 physical detectors, but the upstream Figshare release supplies no hardware channel-to-optode lookup table, so physical source/detector mapping cannot be recovered without guessing."
+  },
+  "type": {
+    "Description": "Optode role placeholder (source or detector) paired 1:1 with each of the 204 exported channels."
+  },
+  "x": {
+    "Description": "Optode coordinate unavailable (n/a; no hardware layout supplied in source release)."
+  },
+  "y": {
+    "Description": "Optode coordinate unavailable (n/a; no hardware layout supplied in source release)."
+  },
+  "z": {
+    "Description": "Optode coordinate unavailable (n/a; no hardware layout supplied in source release)."
+  }
+}

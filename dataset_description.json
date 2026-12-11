@@ -1,0 +1,41 @@
+{
+  "Name": "Performance Enhancement of a Brain-Computer Interface using High-Density Multi-Distance NIRS",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Jaeyoung Shin",
+    "Jinuk Kwon",
+    "Jong-Kwan Choi",
+    "Chang-Hwan Im"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.5606029.v1",
+    "https://figshare.com/articles/dataset/Performance_Enhancement_of_a_Brain-Computer_Interface_using_High-Density_Multi-Distance_NIRS/5606029",
+    "https://doi.org/10.1038/s41598-017-16639-0"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "f2ffd8cc3e",
+      "CodeURL": "https://github.com/nemarDatasets/nm000930/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://figshare.com/articles/dataset/Performance_Enhancement_of_a_Brain-Computer_Interface_using_High-Density_Multi-Distance_NIRS/5606029",
+      "DOI": "10.6084/m9.figshare.5606029.v1",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41598-017-16639-0).",
+  "EthicsApprovals": [
+    "The study was reviewed and approved by the Institutional Review Board (IRB) committee of Hanyang University"
+  ],
+  "Funding": [
+    "MSIT/IITP (ICT R&D program; 2017-0-00432)",
+    "National Research Foundation of Korea (Brain Research Program; NRF-2015M3C7A1031969)"
+  ],
+  "Version": "1.0.0"
+}

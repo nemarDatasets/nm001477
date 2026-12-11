@@ -1,0 +1,53 @@
+{
+  "TaskName": "mentalbci",
+  "SamplingFrequency": 8.13802,
+  "NIRSChannelCount": 408,
+  "NIRSSourceOptodeCount": 204,
+  "NIRSDetectorOptodeCount": 204,
+  "RecordingDuration": 1345.9,
+  "RecordingType": "continuous",
+  "Manufacturer": "OBELAB",
+  "ManufacturersModelName": "NIRSIT",
+  "FactsProvenance": {
+    "wavelengths": {
+      "Value": [
+        780,
+        850
+      ],
+      "Confidence": "stated",
+      "Source": "Release Rawdata file structure.pdf",
+      "Quote": "laser sources emit 780 and 850nm wavelength"
+    },
+    "sampling_frequency": {
+      "Value": 8.138020833333334,
+      "Confidence": "derived-from-data",
+      "Source": "Raw Time column; inspection g3c-e-fig-deep1",
+      "Quote": "All raw runs median step 0.12288 seconds; 1/0.12288 = 8.1380208333 Hz"
+    },
+    "device": {
+      "Value": "OBELAB NIRSIT",
+      "Confidence": "stated",
+      "Source": "Release Rawdata file structure.pdf",
+      "Quote": "manufacturer of NIRSIT (OBELAB, Seoul, Korea)"
+    },
+    "channel_kinds": {
+      "Value": "204 channel pairs, alternating 780/850 continuous-wave amplitude",
+      "Confidence": "stated",
+      "Source": "Release Rawdata file structure.pdf and CSV header",
+      "Quote": "total number of measured channels is 204; Wavelength (780 & 850)"
+    },
+    "intensity_unit": {
+      "Value": "a.u.",
+      "Confidence": "stated",
+      "Source": "Release Rawdata file structure.pdf",
+      "Quote": "unit is arbitrary unit but magnitude proportional to signal power"
+    },
+    "layout": {
+      "Value": "204 channel identifiers; physical source/detector lookup not supplied",
+      "Confidence": "stated",
+      "Source": "Release Rawdata file structure.pdf",
+      "Quote": "1-68 3cm; 69-120 1.5cm; 121-156 2.12cm; 157-204 3.35cm"
+    }
+  },
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
+}
