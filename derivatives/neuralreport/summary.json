@@ -1,0 +1,8 @@
+{
+  "qc_passed": true,
+  "dataset_title": "Performance Enhancement of a Brain-Computer Interface using High-Density Multi-Distance NIRS",
+  "modality": "nirs",
+  "n_subjects": 15,
+  "n_recordings": 45,
+  "recording_hours": 16.823603
+}
