@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Performance Enhancement of a Brain-Computer Interface using High-Density Multi-Distance NIRS",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 15 participants performing a mental-task brain-computer interface paradigm. Data were acquired with a high-density, multi-distance OBELAB NIRSIT system (780 and 850 nm, 204 channels) and converted to BIDS-NIRS in SNIRF format. It supports research on improving fNIRS-based BCI performance through multi-distance measurements.",
+  "methods_description": "Recordings were made with an OBELAB NIRSIT continuous-wave system at about 8.14 Hz, with 204 channels at source-detector distances of 1.5, 2.12, 3 and 3.35 cm, at wavelengths of 780 and 850 nm. Participants performed mental tasks in 10-second task periods. Raw CSV tables were converted to SNIRF without filtering or resampling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Jaeyoung Shin": {},
     "Jinuk Kwon": {},
@@ -9,6 +14,29 @@
       "orcid": "0000-0003-3795-3318"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "multi-distance"
+    },
+    {
+      "term": "high-density"
+    },
+    {
+      "term": "mental tasks"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.5606029.v1",
@@ -43,14 +71,11 @@
       "award_title": "Brain Research Program"
     }
   ],
-  "title": "Performance Enhancement of a Brain-Computer Interface using High-Density Multi-Distance NIRS",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "1.55 GB (46 files)"
   ],
@@ -60,31 +85,6 @@
     ".md",
     ".snirf",
     ".tsv"
-  ],
-  "description": "A BIDS-NIRS conversion of a public fNIRS dataset for brain-computer interface research using high-density, multi-distance continuous-wave NIRS. It contains 45 recordings from 15 participants performing a mental-task BCI paradigm, acquired with the OBELAB NIRSIT system at 780 and 850 nm. Signals are stored as SNIRF CW amplitude channels covering several source-detector distances.",
-  "methods_description": "Recorded with an OBELAB NIRSIT continuous-wave system using 780 and 850 nm lasers, with 204 channels at source-detector separations of 1.5, 2.12, 3 and 3.35 cm, sampled at about 8.14 Hz. Raw CSV tables were converted to SNIRF without filtering or resampling, and marker values were kept as numeric event codes.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "mental task"
-    },
-    {
-      "term": "multi-distance"
-    },
-    {
-      "term": "SNIRF"
-    }
   ],
   "source_hash": "2322111b157a06034f3605b73397a3443af000730263eadae88df30ce9fb91d4"
 }
