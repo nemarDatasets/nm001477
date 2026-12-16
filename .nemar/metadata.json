@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Performance Enhancement of a Brain-Computer Interface using High-Density Multi-Distance NIRS",
-  "description": "This dataset contains continuous-wave fNIRS recordings from 15 participants performing a mental-task brain-computer interface paradigm. Data were acquired with a high-density, multi-distance OBELAB NIRSIT system (780 and 850 nm, 204 channels) and converted to BIDS-NIRS in SNIRF format. It supports research on improving fNIRS-based BCI performance through multi-distance measurements.",
-  "methods_description": "Recordings were made with an OBELAB NIRSIT continuous-wave system at about 8.14 Hz, with 204 channels at source-detector distances of 1.5, 2.12, 3 and 3.35 cm, at wavelengths of 780 and 850 nm. Participants performed mental tasks in 10-second task periods. Raw CSV tables were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 15 participants performing a mental-task brain-computer interface paradigm with a high-density, multi-distance NIRS system (OBELAB NIRSIT). It was used to show that adding multiple source-detector distances improves BCI classification performance. This copy is a BIDS-NIRS (SNIRF) conversion of the original figshare release, covering 45 recordings with 204 channels at 780 and 850 nm.",
+  "methods_description": "Recordings were made with an OBELAB NIRSIT continuous-wave system with 780 and 850 nm sources, 204 measurement channels at source-detector distances of 1.5, 2.12, 3 and 3.35 cm, sampled at about 8.14 Hz. Participants performed mental tasks in roughly 10-second task periods, with numeric marker codes for events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,22 +19,25 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
       "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "multi-distance"
     },
     {
-      "term": "high-density"
+      "term": "mental tasks"
     },
     {
-      "term": "mental tasks"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -84,7 +87,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "2322111b157a06034f3605b73397a3443af000730263eadae88df30ce9fb91d4"
+  "source_hash": "95017c0d0ddf0232c7a04e34c2200b897b872a956aafa22b5c8dcc0af992b11a"
 }
