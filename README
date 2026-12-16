@@ -87,19 +87,21 @@ Acquisition facts that the recording files do not state, with where each value c
 
 - Battery, accelerometer and gyroscope columns not converted..
 
-## Source data, code and quality checks (version 1.0.1)
+## Quality checks and reproducibility (version 1.0.0)
 
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK (raw (note): 100% of channels have non-positive samples, 1% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 0 outlier recordings.
+- Scripts and internal ingestion reports are **not bundled** in this release: there is no `code/` directory in this repository, so `code/processing/fnirs_pipeline.py`, `code/processing/config.py`, `code/processing/README`, `code/qc/`, `code/paper_match/match.json`, and `code/paper_match/MATCH.md` are not distributed here.
+- Independently available upstream resources: the original raw CSV tables and `Rawdata file structure.pdf` are available from Figshare (https://doi.org/10.6084/m9.figshare.5606029.v1), and the associated article is available at https://doi.org/10.1038/s41598-017-16639-0.
+- Automated signal-integrity and feasibility QC output for this release is bundled in `derivatives/neuralreport/` (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
+- Ingestion QC summary (recorded during conversion): unit check OK (raw note: 100% of channels have non-positive samples, 1% a median <= 0, consistent with dark/disconnected channels or a device offset; most channels positive); channel layout CONSISTENT, 0 outlier recordings.
 
 ## Paper and verification
 
 - Paper: Jaeyoung Shin (first author) (2017). Performance enhancement of a brain-computer interface using high-density multi-distance NIRS. Scientific Reports. https://doi.org/10.1038/s41598-017-16639-0
 - Association with this dataset: confirmed (data statement: figshare record with the article's title and abstract / deposit ReferencesAndLinks https://doi.org/10.6084/m9.figshare.5606029.v1 and doi 10.103 [...]; N: 15 healthy volunteers / deposit 15 sub-* folders, 45 recordings (3 sessions); task: mental arithmetic and word-chain tasks vs baseline (BCI) / deposit TaskName mentalbci; device: NIRSIT (OBELAB), 24 sources, 32 detectors, 204 channels, 8.138 Hz / deposit NIRSIT (OBELAB), 8.138 Hz, 780/850; 204 channel pairs (table export); authors: Shin J, Kwon J, Choi J, Im C (Sci Rep) / deposit Authors: Jaeyoung Shin; Jinuk Kwon; Jong-Kwan Choi; Chang-Hwan Im).
-- Checked against this deposit at commit 513a1b38964d (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Verification summary (performed during ingestion; the detailed match logs are not bundled in this release):
 - Agrees (6): device.make (OBELAB); device.model (NIRSIT); device.wavelengths_nm (780, 850); device.sampling_rate_hz (8.138); placement.n_channels (204); participants.n (15).
 - Filled in from the paper (1): EthicsApprovals = The study was reviewed and approved by the Institutional Review Board (IRB) committee of Hanyang University in dataset_description.json (doi:10.1038/s41598-017-16639-0, Materials and Methods > Participants, paragraph 6).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (7): device.short_separation (yes); placement.sd_distance_mm (15, 21.2, 30, 33.5); placement.regions (prefrontal cortex); participants.age_mean (22.5); participants.age_sd (2.1); participants.age_unit (years); participants.population (adults).
+- Stated by the paper, not in the BIDS metadata of this deposit (not written into data or participant files) (7): device.short_separation (yes); placement.sd_distance_mm (15, 21.2, 30, 33.5); placement.regions (prefrontal cortex); participants.age_mean (22.5); participants.age_sd (2.1); participants.age_unit (years); participants.population (adults).
 - Disagrees (2): placement.n_sources: deposit 204, paper 24; placement.n_detectors: deposit 204, paper 32. The data were kept; see Known issues.
 - Ethics (paper): "The study was reviewed and approved by the Institutional Review Board (IRB) committee of Hanyang University" (doi:10.1038/s41598-017-16639-0, Materials and Methods > Participants, paragraph 6); consent: "each participant signed a written consent prior to their participation in the experiment".
 ## SNIRF container notes
