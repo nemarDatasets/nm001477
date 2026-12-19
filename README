@@ -87,7 +87,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 - Battery, accelerometer and gyroscope columns not converted..
 
-## Quality checks and reproducibility (version 1.0.0)
+## Quality checks and reproducibility (version 1.0.1)
 
 - Scripts and internal ingestion reports are **not bundled** in this release: there is no `upstream source (10.6084/m9.figshare.5606029.v1, not bundled here) directory in this repository, so `upstream source (10.6084/m9.figshare.5606029.v1, not bundled here) `upstream source (10.6084/m9.figshare.5606029.v1, not bundled here) `upstream source (10.6084/m9.figshare.5606029.v1, not bundled here) `upstream source (10.6084/m9.figshare.5606029.v1, not bundled here) `upstream source (10.6084/m9.figshare.5606029.v1, not bundled here) and `upstream source (10.6084/m9.figshare.5606029.v1, not bundled here) are not distributed here.
 - Independently available upstream resources: the original raw CSV tables and `Rawdata file structure.pdf` are available from Figshare (https://doi.org/10.6084/m9.figshare.5606029.v1), and the associated article is available at https://doi.org/10.1038/s41598-017-16639-0.
